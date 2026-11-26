@@ -1,12 +1,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Brain Bench Apps makes free, installable web apps for learning: Mapdle, Flashcard Flurry, Geography Gym, and Analog Math Clock.">
+<meta name="description" content="Brain Bench Apps makes free web apps: Mapdle, Flashcard Flurry, Geography Gym, and Analog Math Clock for learning, and Mystery Name Draw for gift exchanges.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="canonical" href="https://brainbenchapps.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Brain Bench Apps">
 <meta property="og:title" content="Brain Bench Apps — Learn, practice, play">
-<meta property="og:description" content="Free, installable web apps for learning: Mapdle, Flashcard Flurry, Geography Gym, and Analog Math Clock.">
+<meta property="og:description" content="Free web apps: Mapdle, Flashcard Flurry, Geography Gym, and Analog Math Clock for learning, and Mystery Name Draw for gift exchanges.">
 <meta property="og:url" content="https://brainbenchapps.com/">
 <meta property="og:image" content="https://brainbenchapps.com/og/brain-bench-apps.png">
 <meta property="og:image:width" content="1200">
@@ -35,6 +35,8 @@
     --gg: #4338ca;
     --mapdle: #b0325c;
     --amc: #9c6a16;
+    --mnd: #7e22ce;
+    --qd: #0e7490;
 
     --display: 'Archivo', 'Helvetica Neue', system-ui, sans-serif;
     --body: 'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -54,6 +56,8 @@
       --gg: #a9a4ff;
       --mapdle: #f287a7;
       --amc: #e0a84a;
+      --mnd: #d8b4fe;
+      --qd: #67e8f9;
       color-scheme: dark;
     }
   }
@@ -70,6 +74,8 @@
     --gg: #a9a4ff;
     --mapdle: #f287a7;
     --amc: #e0a84a;
+    --mnd: #d8b4fe;
+    --qd: #67e8f9;
     color-scheme: dark;
   }
 
@@ -286,6 +292,12 @@
     padding: 0;
     list-style: none;
   }
+  /* A section with a single card: left alone it stretches the full
+     width and reads as a banner rather than a card. Declared after
+     .card-grid, because the two weigh the same and the later one
+     wins. */
+  .card-grid-solo { grid-template-columns: minmax(0, 560px); }
+
   .card {
     display: flex;
     flex-direction: column;
@@ -517,6 +529,7 @@
     <a class="wordmark" href="#top">Brain Bench Apps<span class="dot">.</span></a>
     <nav class="site-nav" aria-label="Sections">
       <a href="#apps">Apps</a>
+      <a href="#group-apps">For groups</a>
       <a href="#approach">How they work</a>
       <a href="#about">About</a>
       <a href="#next">What's next</a>
@@ -535,6 +548,8 @@
         <li><a href="#flashcard-flurry"><span class="swatch" style="background: var(--ff)"></span>Flashcard Flurry</a></li>
         <li><a href="#geography-gym"><span class="swatch" style="background: var(--gg)"></span>Geography Gym</a></li>
         <li><a href="#analog-math-clock"><span class="swatch" style="background: var(--amc)"></span>Analog Math Clock</a></li>
+        <li><a href="#mystery-name-draw"><span class="swatch" style="background: var(--mnd)"></span>Mystery Name Draw</a></li>
+        <li><a href="#quick-draw"><span class="swatch" style="background: var(--qd)"></span>Quick Draw</a></li>
       </ul>
     </div>
   </section>
@@ -615,6 +630,54 @@
     </div>
   </section>
 
+  <div class="wrap"><div class="bench" role="presentation"></div></div>
+
+  <section class="apps" id="group-apps">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>For groups</h2>
+        <p>These run an event for other people, so they need a connection rather than working offline.</p>
+      </div>
+
+      <div class="feature" id="mystery-name-draw" style="--tint: var(--mnd)">
+        <div>
+          <span class="badge">Gift exchanges</span>
+          <h3>Mystery Name Draw</h3>
+          <p class="tagline">Draw names without making anyone sign up.</p>
+          <p class="blurb">A gift exchange or a book swap, set up in about two minutes. Everyone adds a wishlist and can say who they'd rather not draw &mdash; and you can set that for them too. Each person gets their own link and finds out who they drew, and even you won't know who has who.</p>
+          <p class="host">Start one at mysterynamedraw.com</p>
+          <a class="play" href="https://mysterynamedraw.com/">Start an exchange <span aria-hidden="true">&rarr;</span></a>
+        </div>
+        <div>
+          <p class="side-label">What you get</p>
+          <ul>
+            <li>Wishlists and preferences</li>
+            <li>Restrictions, each one direction</li>
+            <li>A private link per person</li>
+            <li>Anonymous messaging</li>
+            <li>Reminders, and a draw that runs itself</li>
+          </ul>
+        </div>
+      </div>
+
+      <ul class="card-grid card-grid-solo">
+        <li class="card" id="quick-draw" style="--tint: var(--qd)">
+          <h3>Quick Draw</h3>
+          <p class="host">mysterynamedraw.com</p>
+          <p class="tagline">Everyone's in the room. Draw now.</p>
+          <p class="blurb">Paste a list of names, say what the draw is for, and the answer is on screen. No email, no event, and nothing kept &mdash; for when you're all together and just need the names pulled.</p>
+          <ul>
+            <li>Draw names or hand out work</li>
+            <li>Partner people up</li>
+            <li>Split into groups</li>
+            <li>Nothing stored anywhere</li>
+          </ul>
+          <a class="open" href="https://mysterynamedraw.com/#/quick">Open Quick Draw <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
   <section class="approach" id="approach">
     <div class="wrap">
       <p class="eyebrow">How they work</p>
@@ -690,6 +753,7 @@
       <a href="https://flashcardflurry.com/">Flashcard Flurry</a>
       <a href="https://geographygym.com/">Geography Gym</a>
       <a href="https://analogmathclock.com/">Analog Math Clock</a>
+      <a href="https://mysterynamedraw.com/">Mystery Name Draw</a>
       <a href="https://flashcardflurry.com/support/">Support</a>
       <a href="/privacy/">Privacy</a>
     </div>
